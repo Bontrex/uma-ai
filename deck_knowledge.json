@@ -1,0 +1,79 @@
+{
+  "deck_templates": {
+    "Sprint": {
+      "ratio": "3 Speed, 2 Wit (or 2 Power), 1 Speed/Power",
+      "priority_stats": ["Speed", "Power", "Wit"],
+      "target_stamina": "300-400 (plus 1 recovery if needed)",
+      "notes": "Stamina is minimal in Sprint. Stack Speed and Wit/Power; Front Runners love Speed + Wit."
+    },
+    "Mile": {
+      "ratio": "3 Speed, 1-2 Power, 1-2 Wit (or 1 Stamina)",
+      "priority_stats": ["Speed", "Power", "Wit"],
+      "target_stamina": "500-600",
+      "notes": "Power helps acceleration in Mile. 1 Stamina card or Stamina sparks usually cover Mile."
+    },
+    "Medium": {
+      "ratio": "3 Speed, 2 Stamina, 1 Wit",
+      "priority_stats": ["Speed", "Stamina", "Power", "Wit"],
+      "target_stamina": "700-850 + 1 Gold Recovery (e.g., Swinging Maestro)",
+      "notes": "Balanced Speed + Stamina. Borrowing Super Creek (SSR Stamina) is huge if you lack Stamina."
+    },
+    "Long": {
+      "ratio": "3 Speed, 2-3 Stamina, 0-1 Wit",
+      "priority_stats": ["Stamina", "Speed", "Power"],
+      "target_stamina": "950-1100+ with 1-2 Gold Recoveries (Swinging Maestro, etc.)",
+      "notes": "Stamina check is strict. Always bring Super Creek (SSR) or strong MLB Stamina SRs."
+    }
+  },
+  "umas": {
+    "Sakura Bakushin O": { "distance": "Sprint", "style": "Front", "notes": "Pure Speed/Wit spam works great." },
+    "Haru Urara": { "distance": "Sprint", "style": "Late", "notes": "Dirt Sprinter; needs Speed + Power + Wit." },
+    "Taiki Shuttle": { "distance": "Mile", "style": "Front/Pace", "notes": "Turf/Dirt Mile specialist." },
+    "Oguri Cap": { "distance": "Mile/Medium", "style": "Pace/Late", "notes": "Very flexible; Turf & Dirt capable." },
+    "Vodka": { "distance": "Mile", "style": "Late", "notes": "High Power + Speed priority for Late Surger." },
+    "Silence Suzuka": { "distance": "Mile/Medium", "style": "Front", "notes": "Front Runner; loves Speed + Wit + early lead skills." },
+    "Daiwa Scarlet": { "distance": "Mile/Medium", "style": "Front/Pace", "notes": "Balanced Speed/Stamina/Wit." },
+    "El Condor Pasa": { "distance": "Mile/Medium", "style": "Pace", "notes": "Turf & Dirt flexible." },
+    "Grass Wonder": { "distance": "Mile/Medium", "style": "Late", "notes": "Late Surger; needs Power + Speed." },
+    "Tokai Teio": { "distance": "Medium", "style": "Pace", "notes": "Medium Pace Chaser; Speed + Stamina + Power." },
+    "Special Week": { "distance": "Medium/Long", "style": "Pace", "notes": "Needs solid Stamina for Tenno Sho Spring." },
+    "Symboli Rudolf": { "distance": "Medium/Long", "style": "Pace/Late", "notes": "Strong ult; needs Stamina + Wit for skill procs." },
+    "Gold Ship": { "distance": "Long", "style": "End", "notes": "End Closer; high Stamina + Power + Swinging Maestro." },
+    "Mejiro McQueen": { "distance": "Long", "style": "Front/Pace", "notes": "Long specialist; high Stamina + Speed." },
+    "Rice Shower": { "distance": "Long", "style": "Pace", "notes": "Long specialist; high Stamina + Swinging Maestro." },
+    "Mayano Top Gun": { "distance": "Medium/Long", "style": "Front/Pace", "notes": "Flexible Long/Medium runner." },
+    "Super Creek": { "distance": "Medium/Long", "style": "Pace", "notes": "Built-in recovery, still wants Stamina + Speed." },
+    "Agnes Tachyon": {
+      "distance": "Medium/Long",
+      "style": "Pace",
+      "growth_rates": "+20% Speed, +10% Guts",
+      "aptitudes": "Turf A, Medium A, Long B, Pace Chaser A",
+      "career_goals": ["Make Debut (1600m)", "Yayoi Sho (2000m)", "Satsuki Sho (2000m)", "Japanese Derby (2400m)", "Kikuka Sho (3000m Long)", "Osaka Hai (2000m)", "Takarazuka Kinen (2200m)", "Tenno Sho Autumn (2000m)", "Arima Kinen (2500m Long)"],
+      "target_stats": "Speed 1200+, Power ~1000, Stamina 500-600 (relying on U=ma2 recovery), Wit 600-1000+",
+      "notes": "Has built-in stamina recovery ult (U=ma2 / Introduction to Physiology), so 500-600 Stamina is enough for Career/Medium with Pace Chaser. Focus on Speed (1200+), Power (~1000), and high Wit."
+    }
+  },
+  "support_cards": [
+    { "name": "Kitasan Black (Fire at My Heels)", "rarity": "SSR", "type": "Speed", "tier": "S+", "key_skills": ["Corner Professor"], "notes": "#1 Speed card; fits almost every deck. Great borrow target at MLB." },
+    { "name": "Biko Pegasus", "rarity": "SSR", "type": "Speed", "tier": "S", "key_skills": ["Plan X"], "notes": "Huge training effectiveness; great for Sprint/Mile." },
+    { "name": "Silence Suzuka", "rarity": "SSR", "type": "Speed", "tier": "A", "key_skills": ["Left-Handed", "Concentration"], "notes": "Best for Front Runners." },
+    { "name": "Sweep Tosho", "rarity": "SR", "type": "Speed", "tier": "S (SR)", "key_skills": ["Lone Wolf", "Slipstream"], "notes": "Top F2P Speed SR; MLB outperforms 0LB-1LB SSRs." },
+    { "name": "King Halo", "rarity": "SR", "type": "Speed", "tier": "A (SR)", "key_skills": ["Corner Recovery", "Homestretch Haste"], "notes": "Strong Sprint/general Speed SR." },
+    { "name": "Eishin Flash", "rarity": "SR", "type": "Speed", "tier": "A (SR)", "key_skills": ["Late Surger skills"], "notes": "Reliable stat stick with energy/mood events." },
+
+    { "name": "Super Creek (Piece of Mind)", "rarity": "SSR", "type": "Stamina", "tier": "S+", "key_skills": ["Swinging Maestro"], "notes": "Mandatory/best-in-slot for Medium/Long due to Swinging Maestro." },
+    { "name": "Mayano Top Gun", "rarity": "SR", "type": "Stamina", "tier": "A (SR)", "key_skills": ["Pace/General skills"], "notes": "Best F2P Stamina SR for raw stat output." },
+    { "name": "Manhattan Cafe", "rarity": "SR", "type": "Stamina", "tier": "A (SR)", "key_skills": ["Stamina/Long skills"], "notes": "Solid F2P Stamina SR for Long runners." },
+
+    { "name": "Vodka", "rarity": "SSR", "type": "Power", "tier": "S", "key_skills": ["Breath of Fresh Air"], "notes": "Top Power SSR with gold recovery." },
+    { "name": "Agnes Digital", "rarity": "SR", "type": "Power", "tier": "A (SR)", "key_skills": ["Mile/Dirt skills"], "notes": "High specialty priority Power SR." },
+    { "name": "Biwa Hayahide", "rarity": "SR", "type": "Power", "tier": "A (SR)", "key_skills": ["Pace/Medium skills"], "notes": "Solid Power SR stat stick." },
+
+    { "name": "Fine Motion (Wave of Gratitude)", "rarity": "SSR", "type": "Wit", "tier": "S+", "key_skills": ["Speed Star"], "notes": "#1 Wit card; huge training efficiency & energy recovery." },
+    { "name": "Nice Nature", "rarity": "SR", "type": "Wit", "tier": "S (SR)", "key_skills": ["Debuffs", "General"], "notes": "Top F2P Wit SR with great race bonus." },
+    { "name": "Marvelous Sunday", "rarity": "SR", "type": "Wit", "tier": "A (SR)", "key_skills": ["Ramp Up"], "notes": "Consistent Wit SR." },
+    { "name": "Agnes Tachyon", "rarity": "SR", "type": "Wit", "tier": "A (SR)", "key_skills": ["Medium/Pace skills"], "notes": "Good Wit SR for Medium runners." },
+
+    { "name": "Tazuna Hayakawa", "rarity": "SSR", "type": "Friend", "tier": "S", "key_skills": ["Concentration"], "notes": "Great for consistency, mood, and energy discounts." }
+  ]
+}

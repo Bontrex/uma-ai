@@ -1,0 +1,13 @@
+{
+  "notes": "Edit this list with the Support Cards you actually own and their Limit Break (0 to 4, where 4 = MLB).",
+  "owned_cards": [
+    { "name": "Sweep Tosho", "rarity": "SR", "type": "Speed", "lb": 4 },
+    { "name": "King Halo", "rarity": "SR", "type": "Speed", "lb": 3 },
+    { "name": "Eishin Flash", "rarity": "SR", "type": "Speed", "lb": 2 },
+    { "name": "Mayano Top Gun", "rarity": "SR", "type": "Stamina", "lb": 4 },
+    { "name": "Manhattan Cafe", "rarity": "SR", "type": "Stamina", "lb": 3 },
+    { "name": "Agnes Digital", "rarity": "SR", "type": "Power", "lb": 3 },
+    { "name": "Nice Nature", "rarity": "SR", "type": "Wit", "lb": 4 },
+    { "name": "Marvelous Sunday", "rarity": "SR", "type": "Wit", "lb": 2 }
+  ]
+}

@@ -1,0 +1,9 @@
+google-genai>=1.0.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+mss>=9.0.0
+pillow>=10.0.0
+pygetwindow>=0.0.9
+pyautogui>=0.9.54
+keyboard>=0.13.5
+rich>=13.7.0
