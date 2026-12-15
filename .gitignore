@@ -4,6 +4,7 @@ __pycache__/
 debug_screenshots/
 logs/
 Reference/
+PRESENTATION_AND_TIMESTAMPS.md
 *.mp4
 *.mkv
 *.mov

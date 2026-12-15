@@ -26,5 +26,4 @@ An autonomous Hybrid **Pixel-CV + Multimodal LLM** agent that plays **Uma Musume
    ```
 
 ## Documentation
-- **[HOW_IT_WORKS.md](HOW_IT_WORKS.md)** — Architecture diagram, Prompt Engineering techniques, and design overview.
-- **[PRESENTATION_AND_TIMESTAMPS.md](PRESENTATION_AND_TIMESTAMPS.md)** — File-by-file code walkthrough and full gameplay video timestamp index.
+- **[HOW_IT_WORKS.md](HOW_IT_WORKS.md)** — Architecture diagram, Prompt Engineering techniques, and file-by-file design overview.
